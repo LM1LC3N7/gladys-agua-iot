@@ -81,3 +81,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0.
+
+Micronova and its logo are trademarks of Micronova S.r.l. This integration is unofficial and is not affiliated with, endorsed or sponsored by Micronova S.r.l.

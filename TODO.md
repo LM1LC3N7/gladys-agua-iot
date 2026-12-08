@@ -43,6 +43,7 @@ No dedicated topic for this integration. Once the 10 integrations claimed on
 
 ## Decisions
 
+- 2026-12-08 — Logo: not found; micronova.it is unreachable with a valid certificate, no logo or press kit found; trademark notice added
 - **SDK `^0.16.0`** (2026-11-03, migration wave 5): it adds the ai, tts and
   music types; no effect here (`poll_frequency` unused, the devices carry
   `should_poll: false`). `keywords`, `countries` and

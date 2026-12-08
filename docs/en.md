@@ -107,3 +107,5 @@ Ported from the Home Assistant integration
 by Vincent Wolsink and contributors, based on
 [py-agua-iot](https://github.com/fredericvl/py-agua-iot) by Frederic Van
 Linthoudt (Apache License 2.0).
+
+Micronova and its logo are trademarks of Micronova S.r.l. This integration is unofficial and is not affiliated with, endorsed or sponsored by Micronova S.r.l.

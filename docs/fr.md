@@ -115,3 +115,5 @@ Portée de l'intégration Home Assistant
 de Vincent Wolsink et ses contributeurs, basée sur
 [py-agua-iot](https://github.com/fredericvl/py-agua-iot) de Frederic Van
 Linthoudt (licence Apache 2.0).
+
+Micronova et son logo sont des marques de Micronova S.r.l. Cette intégration est non officielle, sans lien avec Micronova S.r.l. ni approuvée par Micronova S.r.l.
